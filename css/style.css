@@ -1,0 +1,76 @@
+/******************************************
+/* CSS
+/*******************************************/
+
+/* Box Model Hack */
+*{
+  box-sizing: border-box;
+}
+body{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url(weather\img\partiallyCloudyDay.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: rgb(213, 253, 253);
+  font-family: 'Courier New', Courier, monospace;
+}
+
+/******************************************
+/* LAYOUT
+/*******************************************/
+h1{
+  font-size: 2.5em;
+  color: rgb(52, 113, 152);
+}
+h2{
+  font-size: 1.3em;
+}
+button{
+  margin: 1em;
+  font-size: 1.5em;
+  background-color: rgb(74, 166, 224);
+  color: white;
+  border: 2px solid rgb(67, 146, 194);
+  border-radius: 5px;
+}
+img{
+  display: none;
+  margin: 0 auto;
+  height: 75vh;
+}
+#today{
+  width: 90%;
+  display: flex;
+  padding: 2.5%;
+  justify-content: space-between;
+  text-align: center;
+  color: rgb(44, 44, 44);
+}
+
+#forcast{
+  font-size: 2em;
+  color: rgb(52, 113, 152);
+}
+
+#next5Days{
+  color: rgb(44, 44, 44);
+  font-size: 1.25em;
+  width: 100%;
+  text-align: center;
+}
+#five{
+  display: flex;
+  margin: 1%;
+ justify-content: space-around;
+}
+.day{
+  padding: 10px;
+}
+
+/******************************************
+/* ADDITIONAL STYLES
+/*******************************************/
